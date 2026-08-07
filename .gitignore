@@ -4,10 +4,10 @@ import java.util.Scanner;
 
 
 
-  class Admine extends User{
+  class Admin extends User{
 
 
-    Admine(int id, String name,int pass){
+    Admin(int id, String name,int pass){
         this.id=id;
         this.name=name;
         this.pass=pass;
