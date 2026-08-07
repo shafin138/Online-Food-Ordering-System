@@ -111,16 +111,16 @@ public class Main {
           case 2 :
                int Adminepass=00;
 
-              System.out.println("Inter Admine pass : ");
+              System.out.println("Inter Admin pass : ");
               int passs = cin.nextInt();
 
 
 
-              if(passs == Adminepass){
+              if(passs == Adminpass){
 
 
               while(true) {
-                   System.out.println("========= HI ADMINE ==========");
+                   System.out.println("========= HI ADMIN ==========");
                   System.out.print("Inteer your Id :");
                   int Id = cin.nextInt();
                   cin.nextLine();
@@ -129,10 +129,10 @@ public class Main {
                   System.out.print("Inteer your pass :");
                   int Pass = cin.nextInt();
 
-                  arr.add(new Admine(Id, nam,Pass));
-                  System.out.println("1.Add new admine\n2.No");
+                  arr.add(new Admin(Id, nam,Pass));
+                  System.out.println("1.Add new admin\n2.No");
 
-                  System.out.println(" you want to Other admine?: ");
+                  System.out.println(" you want to Other admin?: ");
                   int n = cin.nextInt();
                   if (n == 2) {
                       break;
